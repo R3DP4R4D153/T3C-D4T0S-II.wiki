@@ -13,4 +13,4 @@
 * Tarea 1 :
 * Tarea 2 :
 ### About:
-* [About](https://github.com/SkyHunter2099/TEC-Estructuras-de-Datos-II/wiki/About-%7C-Portafolio)
+* Portafolio: [About](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/About)
