@@ -1,0 +1,32 @@
+---
+
+## Portafolio | Estructuras de Datos II
+
+---
+
+![TEC](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
+
+---
+
+****Área Académica de Ingeniería en Computadores****
+
+****Programa de Licenciatura en Ingeniería en Computadores****
+
+****Curso: CE-2103-2020-01****
+
+---
+
+**Profesor:**
+* Dr. Antonio González Torres.
+
+---
+
+**Estudiante:**
+* Adrian Gomez Garro 2019219617
+---
+
+****Cartago, CR.****
+
+****I Semestre 2020.****
+
+---
