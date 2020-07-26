@@ -21,15 +21,23 @@ En el se comienza almacenando del byte más al menos significativo, exactamente 
 ## Programación Orientada a Objetos 
 
 ### Herencia 
-Los objetos hijos obtienen todo el código del padre excepto las variables privadas del padre.
+* Los objetos hijos obtienen todo el código del padre excepto las variables privadas del padre.
+* Crear una clase basada en otra existente.
+* La subclase extiende una clase padre.
+
 
 ### Clases Abstracta
-Es una mezcla de métodos concretos y métodos no utilizados, Declarar una clase abstracta significa que no se puede instanciar directamente, por lo tanto un objeto no puede ser creado de este tipo de clase.
+* Es una mezcla de métodos concretos y métodos no utilizados
+* Declarar una clase abstracta significa que no se puede instanciar directamente, por lo tanto un objeto no puede ser creado de este tipo de clase.
+* Solo se puede heredar de ella.
+* Su único propósito es definir una interfaz común.
+
 
 ### Override
+Una subclase puede sobre escribir un método de la clase padre.
 
 ### Overloading
 Cuando existen distintos métodos con el mismo nombre pero con diferentes parámetros por ello se dice que estos métodos están sobrecargados.
 
 ### Polymorphism
-
+2 Clases pueden ejecutar la misma acción de formas diferentes.
