@@ -19,8 +19,8 @@
 * Clase 15: [05/06/2020](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-15)
 * Clase 16: [10/06/2020](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-16)
 * Clase 17: [12/06/2020](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-17)
-* Clase 18: 
-* Clase 19:
+* Clase 18: [17/06/2020](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-18)
+* Clase 19: 
 * Clase 20:
 * Clase 21:
 * Clase 22:
