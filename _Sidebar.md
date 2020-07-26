@@ -39,6 +39,6 @@
 * [[GOT]](https://github.com/R3DP4R4D153/PROYECTO-III-GOT)
 ---
 ### Acerca del Portafolio:
-* [About](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/About)
+* [[ABOUT]](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/About)
 ---
 ---
