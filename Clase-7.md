@@ -1,6 +1,6 @@
-## UML
+# UML
 
-### Por que es el modelado necesario?
+## Por que es el modelado necesario?
 
 UML esta compuesto de 3 tipos de modelos
 * Modelo funional 
