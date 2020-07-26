@@ -8,11 +8,13 @@ UML esta compuesto de 3 tipos de modelos
 * Modelo Dinamico
 
 ### Modelo funcional
-
-* Es un modelo de diagrama de casos de uso que captura el comportamiento del sistema, subsistema, clases o componentes hacia un usuario.
-* Parte el sistema en transacciones que tienen sentido para el usuario
-
-*Association
-*Extend
-*Include
-*Use case generalization 
+## Diagrama de Casos de Uso
+* Captura el comportamiento de sistemas, subsistemas, clases y componentes. Como los vería un usuario externo.
+* Particiona el sistema en transacciones significativas para los actores.
+* Un caso de uso es una unidad coherente de funcionalidad expresado en términos de mensajes entre el sistema y los actores.
+* Descripciones lógicas de una porción de funcionalidad.
+* Relaciones de: Include, extend, association, generalization.
+  * Association = Comunicación entre el actor y el caso de uso.
+  * Extend = Inserción de comportamiento adicional desconocido en el caso de uso.
+  * Include = Inserción de comportamiento adicional en la base del caso de uso que describe explícitamente la inserción.
+  * Generalizacion = Relación entre u casi de uso general y uno más específico que hereda del general.
