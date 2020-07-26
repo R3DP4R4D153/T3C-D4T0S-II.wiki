@@ -28,8 +28,12 @@
 * Clase 24:
 * Clase 25:
 * Clase 26:
+
+---
+
 ### Proyecto 1:
 * [[VS MEMORY MANAGER]](https://github.com/SlimeVRS/VS-Memory-Manager/wiki)
+---
 ### Proyecto 2:
 * [[SPIRIT TOWER]](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER)
 ### Proyecto 3:
