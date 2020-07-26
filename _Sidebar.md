@@ -1,6 +1,4 @@
----
----
-## Portafolio:
+# Portafolio:
 ---
 ### Página de Inicio:
 * [[HOME]](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki)
