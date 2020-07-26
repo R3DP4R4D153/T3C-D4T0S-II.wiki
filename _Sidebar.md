@@ -1,6 +1,6 @@
-## Inicio:
-* Inicio : [Home](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki)
 ## Portafolio:
+### Página de Inicio:
+* [Home](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki)
 ### Clases:
 * Clase 01: [12/02/2020](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-1)
 * Clase 02: [14/02/2020](https://github.com/R3DP4R4D153/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-2)
