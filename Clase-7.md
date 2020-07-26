@@ -7,8 +7,8 @@ UML esta compuesto de 3 tipos de modelos
 * Modelo Objeto 
 * Modelo Dinamico
 
-### Modelo funcional
-## Diagrama de Casos de Uso
+## Modelo funcional
+### Diagrama de Casos de Uso
 * Captura el comportamiento de sistemas, subsistemas, clases y componentes. Como los vería un usuario externo.
 * Particiona el sistema en transacciones significativas para los actores.
 * Un caso de uso es una unidad coherente de funcionalidad expresado en términos de mensajes entre el sistema y los actores.
