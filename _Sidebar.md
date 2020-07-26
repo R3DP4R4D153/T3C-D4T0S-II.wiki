@@ -28,15 +28,17 @@
 * Clase 24:
 * Clase 25:
 * Clase 26:
-
 ---
-
 ### Proyecto 1:
 * [[VS MEMORY MANAGER]](https://github.com/SlimeVRS/VS-Memory-Manager/wiki)
 ---
 ### Proyecto 2:
 * [[SPIRIT TOWER]](https://github.com/R3DP4R4D153/PROYECTO-II-SPIRIT-TOWER)
+---
 ### Proyecto 3:
 * [[GOT]](https://github.com/R3DP4R4D153/PROYECTO-III-GOT)
+---
 ### Acerca del Portafolio:
 * [About](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/About)
+---
+---
