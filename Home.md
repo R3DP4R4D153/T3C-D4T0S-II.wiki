@@ -7,8 +7,6 @@
 * Clase 5 : [03/03/2020](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-5)
 * Clase 6 : [06/03/2020](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-6)
 * Clase 7 : [13/03/2020](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/Clase-7)
-### Tareas:
-* Tarea 1 :
-* Tarea 2 :
-### About:
-* Portafolio: [About](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/About)
+
+### Acerca del Portafolio:
+* [About](https://github.com/SkyHunter2099/TEC-ALGORITMOS_Y_ESTRUCTURAS_DE_DATOS_II/wiki/About)
