@@ -12,10 +12,6 @@
 * Representa la explotación inteligente de una búsqueda aleatoria para resolver problemas de optimizacion
 * No es completamente aleatorio. Explotan información historica para dirigir la búsqueda
 * Esto estimula el proceso de selección natural. Usa técnicas basadas en la biología evolutiva tales como herencia, mutación, selección y recombinación
-### Representación de la solución
-* La representación típica es un array de bits
-* Intente usar una representación de largo fijo. Esto facilitara el crossover
-* Inicialmente se dio una solución al problema de knapsack usando programación dinámica. ¿Que pasaría si se usan algoritmos genéticos?
 ### Definiciones
 * Célula: Contiene cromosomas
 * Cromosomas: Conjunto de genes. Esquema o plano de un individuo
@@ -28,3 +24,7 @@
 * Población: Grupo de individuos
 * Espacio de búsqueda: Todas las soluciones posibles para un problema
 * Genoma: Colección de cromosomas para un individuo
+### Representación de la solución
+* La representación típica es un array de bits
+* Intente usar una representación de largo fijo. Esto facilitara el crossover
+* Inicialmente se dio una solución al problema de knapsack usando programación dinámica. ¿Que pasaría si se usan algoritmos genéticos?
