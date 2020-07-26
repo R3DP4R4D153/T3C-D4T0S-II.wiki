@@ -83,27 +83,27 @@ Cuando el Serial ATA (SATA) fue introducido, el viejo termino ATA fue cambiado p
 * Los datos están escritos idénticamente en 2 dispositivos
 * Al menos 2 discos
 * Redundancia
-RAID 2
+## RAID 2
 * No son comúnmente usados en practica
 * Existe la implementacion
 * Striping a nivel de bits
 * Todas las rotaciones de los discos son sincronizados
 * El bit de pariedad es calculado a través de un set de bits correspondiente y guardado en al menos un dispositivo de pariedad
-RAID 3
+## RAID 3
 * Striping a nivel de bits
 * Pariedad dedicada
 * Todas las rotaciones de discos están sincronizadas
 * La pariedad se calcula a través de un set de bytes correspondiente y almacenado en un dispositivo de pariedad dedicado
 * No se usa en practica comúnmente
 * Existe la implementación
-RAID 4
+## RAID 4
 * Striping a nivel de bloqueo
 * Pariedad dedicada
 * Equivalente a RAID 5 con la diferencia que la pariedad esta guardada en un solo dispositivo
 * Los archivos están distribuidos entre dispositivos
 * Cada dispositivo opera independientemente
 * I/O requests pueden ser realizadas en paralelo
-RAID 5
+## RAID 5
 * Striping a nivel de bloqueo
 * Pariedad distribuida
 * Provee tolerancia a fallas incluso si dos discos fallan
