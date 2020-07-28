@@ -26,10 +26,7 @@
 * Clase 20: [[26/06/2020]](https://github.com/R3DP4R4D153/T3C-D4T0S-II/wiki/Clase-20)
 * Clase 21: [[15/07/2020]](https://github.com/R3DP4R4D153/T3C-D4T0S-II/wiki/Clase-21)
 * Clase 22: [[22/07/2020]](https://github.com/R3DP4R4D153/T3C-D4T0S-II/wiki/Clase-22)
-* Clase 23:
-* Clase 24:
-* Clase 25:
-* Clase 26:
+* Clase 23: [[24/07/2020]](https://github.com/R3DP4R4D153/T3C-D4T0S-II/wiki/Clase-23)
 ---
 ### Proyecto 1:
 * [[VS MEMORY MANAGER]](https://github.com/SlimeVRS/VS-Memory-Manager/wiki)
